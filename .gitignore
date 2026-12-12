@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Streamlit & Cache
+.streamlit/secrets.toml
+data/cache/
+*.tmp
+
+# Trained model binaries (keep .gitkeep)
+models/*.joblib
+!models/.gitkeep
+
+# Data CSVs (keep .gitkeep and sample dataset)
+data/*.csv
+!data/sample_weather.csv
+!data/.gitkeep
+
+# Testing & IDE
+.pytest_cache/
+.coverage
+htmlcov/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

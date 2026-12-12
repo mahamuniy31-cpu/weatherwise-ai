@@ -1,0 +1,22 @@
+# Core Data & Numerical Computing
+pandas>=2.2.0,<3.0.0
+numpy>=1.26.0,<3.0.0
+
+# Machine Learning & Model Persistence
+scikit-learn>=1.5.0,<2.0.0
+joblib>=1.4.0,<2.0.0
+
+# Visualization
+plotly>=5.22.0,<7.0.0
+matplotlib>=3.9.0,<4.0.0
+seaborn>=0.13.0,<1.0.0
+
+# Web Application
+streamlit>=1.38.0,<2.0.0
+
+# API Requests & Image Assets
+requests>=2.32.0,<3.0.0
+Pillow>=10.4.0,<12.0.0
+
+# Testing
+pytest>=8.3.0,<9.0.0
